@@ -1,0 +1,10 @@
+# Caminho raiz do projeto (onde o YOLO vai começar a procurar)
+path: E:/programacao/deteccao furos
+
+# Caminhos relativos à pasta 'path' acima
+train: train/images
+val: val/images
+
+# Definição das classes
+nc: 1
+names: ["furo_parafuso"]
